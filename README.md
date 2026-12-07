@@ -2,9 +2,9 @@
 
 **Solution Architect | Applied AI & OSS/BSS**
 
-I build AI agents that respect business rules, the way I built telecom systems for 25 years.
+I build AI agents that respect business rules, the way I built telecom systems for more than 15 years.
 
-I turned telecom operators' business rules into production systems for 25 years: product catalogs, ordering, charging and billing, integrated end to end. The last ten were at Ericsson, embedded with Claro Colombia. Today I build AI agents, RAG systems and evaluations in Python, and Flow Audit, an order-audit engine in TypeScript.
+I turned telecom operators' business rules into production systems for more than 15 years: product catalogs, ordering, charging and billing, integrated end to end. The last ten were at Ericsson, embedded with Claro Colombia. Today I build AI agents, RAG systems and evaluations in Python, and Flow Audit, an order-audit engine in TypeScript.
 
 ## Projects
 
