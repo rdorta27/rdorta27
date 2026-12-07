@@ -4,7 +4,7 @@
 
 I build AI agents that respect business rules, the way I built telecom systems for 25 years.
 
-I turned telecom operators' business rules into production systems for 25 years: product catalogs, ordering, charging and billing, integrated end to end. The last ten were at Ericsson, embedded with Claro Colombia. Today I build AI agents, RAG systems and evaluations in Python.
+I turned telecom operators' business rules into production systems for 25 years: product catalogs, ordering, charging and billing, integrated end to end. The last ten were at Ericsson, embedded with Claro Colombia. Today I build AI agents, RAG systems and evaluations in Python, and Flow Audit, an order-audit engine in TypeScript.
 
 ## Projects
 
@@ -12,9 +12,9 @@ I turned telecom operators' business rules into production systems for 25 years:
 
 An audit workbench for BSS order flows: it reads evidence exported from the catalog, OMS, BPM and provisioning, and reports where orders get stuck.
 
-- **Today:** dataset, architecture and rule catalogue in place; the audit engine is next.
+- **Today:** it reads the export files of a fictional operator, joins them, runs five rules and writes a report of the orders that got stuck. The hours are an estimate. The data is synthetic; a real operator's files are next.
 - **Key decision:** it observes evidence exports instead of touching the systems it audits, and reconstructs each order's journey into one canonical event stream before any rule fires.
-- In build · [Repo](https://github.com/rdorta27/flow-audit) · [Site](https://rdorta27.github.io/flow-audit-site/)
+- 0.5.1 · under construction · [Repo](https://github.com/rdorta27/flow-audit) · [Site](https://rdorta27.github.io/flow-audit-site/)
 
 ### Sentinel Engine
 
@@ -28,9 +28,9 @@ A customer-service agent for bank transaction disputes, in Spanish and Portugues
 
 RAG over your Markdown notes: ask a question and get the passages and the exact lines behind the answer.
 
-- **Today:** it answers from one notes folder through a CLI, an HTTP API and an MCP server, and scores its retrieval with a labeled dataset on every run.
+- **Today:** it answers from one notes folder through a CLI, an HTTP API, an MCP server and a local panel, and scores its retrieval with a labeled dataset on every run.
 - **Key decision:** a distance threshold decides what counts as evidence; when nothing qualifies, the model is never called and the result is the explicit negative.
-- v0.2.4 · [Repo](https://github.com/rdorta27/knowman) · [Site](https://rdorta27.github.io/knowman-site/)
+- v0.2.10 · [Repo](https://github.com/rdorta27/knowman) · [Site](https://rdorta27.github.io/knowman-site/)
 
 ## How I work
 
